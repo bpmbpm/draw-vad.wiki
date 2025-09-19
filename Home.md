@@ -1,1 +1,1 @@
-Welcome to the draw-vad wiki!
+Wiki по проекту draw-vad
